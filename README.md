@@ -18,7 +18,8 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Python   8 hrs 37 mins         █████████████████████████   100.00 %
+Python   11 hrs 41 mins        ███████████████████████▒░   93.82 %
+TeX      46 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.18 %
 ```
 
 <!--END_SECTION:waka-->
